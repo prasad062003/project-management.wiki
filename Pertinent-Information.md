@@ -15,7 +15,15 @@ Here we I have listed some of the components required for the model.
 
 ![](https://github.com/prasad062003/project-management/blob/main/Arduino.jpg)
 
-### Servo Motor:-
+### 2.Servo Motor:-
     Micro Servo Motor SG90 is a tiny and lightweight server motor with high output power. Servo can rotate approximately 180 degrees (90 in each direction), and works just like the standard kinds but smaller.
+
+![](https://github.com/prasad062003/project-management/blob/main/micro%20serve%20motor.jpg)
+
+### 3.Stepper Motor:-
+    Move with a consistent pulse. Torque is high in less speed.
+
+
+     
 
 
