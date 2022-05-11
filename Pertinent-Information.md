@@ -23,7 +23,12 @@ Here we I have listed some of the components required for the model.
 ### 3.Stepper Motor:-
     Move with a consistent pulse. Torque is high in less speed.
 
+![](https://github.com/prasad062003/project-management/blob/main/stepper%20motor.jpg)
 
-     
+
+### Stepper Drive:-
+    Stepping driver for controlling bipolar stepper motors ... This means that we can control the stepper motor with just 2 pins.
+
+  
 
 
